@@ -6,8 +6,7 @@
     "location": "asia-south1"
   },
   "bigquery": {
-    "table_name": "transaction",
-    "table_name": "history"
+    "table_name": "transaction"
   },
   "storage": {
     "input_folder": "input/",
